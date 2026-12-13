@@ -3,7 +3,8 @@
   "tagline": "Speak. Track. Escalate.",
   "langEn": "English",
   "langTa": "தமிழ்",
-  "langTaComingSoon": "Tamil coming soon",
+  "langHi": "हिन्दी",
+  "langKn": "ಕನ್ನಡ",
   "demoControls": "Demo controls",
   "demoControlsHide": "Hide demo controls",
   "simulatedTime": "Simulated time",
@@ -85,7 +86,7 @@
   "retry": "Retry",
   "locationMissing": "Please enter the location before registering.",
   "registeredSpoken": "Your complaint is registered. Your complaint ID is {id}. Expected resolution by {date}.",
-  "noTamilVoice": "No Tamil voice is installed on this device, so replies are shown as text only. You can still speak or type in Tamil.",
+  "noVoice": "No {lang} voice is installed on this device, so replies are shown as text only. You can still speak or type in {lang}.",
   "queuedSaved": "Saved on your phone, I'll send it when you're back online",
   "queuedSent": "Sent. Your complaint ID is {id}.",
   "queuedProblem": "One saved item could not be sent and was removed.",
@@ -112,6 +113,11 @@
   "gpsDenied": "Location permission was denied. Type the street or area instead.",
   "gpsTimeout": "We couldn't get your location in time. Type the street or area instead.",
   "gpsUnavailable": "Location isn't available on this device. Type the street or area instead.",
+  "hfHint": "Talk to it like a call: it reads back, you say confirm or what to change.",
+  "supportAlreadyToast": "You already added your voice to {id}.",
+  "supportAddedToast": "Added your voice to {id}. It now has higher priority.",
+  "supportAlreadySpoken": "You already supported that complaint.",
+  "supportAddedSpoken": "Done. I added your voice to the existing complaint.",
   "hf": {
     "welcome": "Hands-free is on. Tell me the problem and where it is. Say stop at any time to leave.",
     "verifyAsk": "Your complaint {id} was marked resolved. Was it fixed? Say yes or no.",
@@ -178,6 +184,6 @@
     "spokenPOTHOLE": "pothole",
     "spokenGARBAGE": "garbage problem",
     "spokenSTREETLIGHT": "streetlight problem",
-    "taUnavailable": "Hands-free needs a Tamil voice installed on this device for Tamil. It is on in English — switch the language to English to use it."
+    "voiceUnavailable": "Hands-free needs a voice for this language installed on your device. It works in English — switch the language to English to use it."
   }
 }
